@@ -1,1 +1,47 @@
-Welcome to the wlmods wiki!
+Welcome!
+
+The WL ModCabinet wiki exists to provide a slightly-easier way of browsing through
+the Wonderlands mods hosted on the
+[wlmods Github](https://github.com/BLCM/wlmods) -- all nicely arranged in
+categories rather than just organized by author.  
+
+This wiki is a resource for users who are just looking to run some mods.
+For information on actually building your own mods, the [BLCMods
+Wiki](https://github.com/BLCM/BLCMods/wiki/Wonderlands-Modding-Info) is your best
+starting point.
+
+# Mod Categories
+- General Gameplay and Balance
+  - <a href="General%20Gameplay%20and%20Balance%3A%20Chaos%20Mode%20Changes">Chaos Mode Changes</a>
+  - <a href="General%20Gameplay%20and%20Balance%3A%20Economy%20Changes">Economy Changes</a>
+  - <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
+- Weapons/Gear
+  - <a href="Weapons%20Gear%3A%20General">General</a>
+  - <a href="Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
+  - <a href="Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
+  - <a href="Weapons%20Gear%3A%20Melee%20Weapons">Melee Weapons</a>
+  - <a href="Weapons%20Gear%3A%20Wards">Wards</a>
+  - <a href="Weapons%20Gear%3A%20Rings">Rings</a>
+- Farming and Looting
+  - <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
+  - <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
+  - <a href="Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>
+- Maps and Public Transport
+  - <a href="Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
+- Audio and Visual
+  - <a href="Audio%20and%20Visual%3A%20UI%20Changes">UI Changes</a>
+- Quality of Life
+  - <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
+  - <a href="Quality%20of%20Life%3A%20Inventory%20Bank%20Changes">Inventory/Bank Changes</a>
+- Other
+  - <a href="Other%3A%20Bugfixes">Bugfixes</a>
+  - <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>
+  - <a href="Other%3A%20Joke%20Mods">Joke Mods</a>
+  - <a href="Other%3A%20Resource%20Mods">Resource Mods</a>
+
+# Other Pages
+
+- [[Authors]]
+- [[About WL ModCabinet Wiki]]
+- [[Contributing to WL ModCabinet]]
+- [[Searching on the Wiki|Searching]]
