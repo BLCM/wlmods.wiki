@@ -12,17 +12,12 @@
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
-**Other mods with the same name:**
-
-- <a href="Skeleton%20Chest%3A%20Free%20Cost%20%28from%20SkeletonChest_FreeCost.wlhotfix%29">Skeleton Chest: Free Cost (from SkeletonChest_FreeCost.wlhotfix)</a>, by DexManly
-
-
 ## Download Methods
 
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/wlmods/master/DexManly/economy/SkeletonChest/SkeletonChest_MoneyCost.wlhotfix">B3HM-Compatible URL / Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/wlmods/master/DexManly/economy/SkeletonChest/SkeletonChest_FreeCost.wlhotfix">B3HM-Compatible URL / Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -41,5 +36,4 @@
 
 ## Description (from inside mod)
 
-    This mod changes the skeleton chest to use money instead of skeleton keys. Obviously pretty cheaty. This mod sets it to 2 million
-    dollars. This will not scale and you may want to adjust BaseValueConstant to be whatever you need it to be.
+    This mod changes the skeleton chest to be FREE instead of skeleton keys. Obviously pretty cheaty.
