@@ -11,9 +11,13 @@
 - <a href="Movement%20Speed%20Cheats%20-%20Extreme%20Improvements">Movement Speed Cheats - Extreme Improvements</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Movement%20Speed%20Cheats%20-%20Normal">Movement Speed Cheats - Normal</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Movement%20Speed%20Cheats%20-%20Reasonable%20Improvements">Movement Speed Cheats - Reasonable Improvements</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Skeleton%20Chest%3A%20Free%20Cost%20%28from%20SkeletonChest_FreeCost.wlhotfix%29">Skeleton Chest: Free Cost (from SkeletonChest_FreeCost.wlhotfix)</a>, by <a href="DexManly">DexManly</a>
+- <a href="Skeleton%20Chest%3A%20Free%20Cost%20%28from%20SkeletonChest_MoneyCost.wlhotfix%29">Skeleton Chest: Free Cost (from SkeletonChest_MoneyCost.wlhotfix)</a>, by <a href="DexManly">DexManly</a>
 - <a href="Starting%20Gear%3A%20Full%20Loadout">Starting Gear: Full Loadout</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Starting%20Gear%3A%20Testing%20Gear">Starting Gear: Testing Gear</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Super%20Buff%3A%20Goblin%20Pickaxe">Super Buff: Goblin Pickaxe</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Super%20Buff%3A%20Manual%20Transmission">Super Buff: Manual Transmission</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Super%20Buff%3A%20Transistor">Super Buff: Transistor</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Wheel%20of%20Fate%3A%20Free%20Cost">Wheel of Fate: Free Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Wheel%20of%20Fate%3A%20Money%20Cost">Wheel of Fate: Money Cost</a>, by <a href="DexManly">DexManly</a>
 
