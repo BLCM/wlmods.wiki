@@ -4,7 +4,7 @@
 
 **Contact (Discord):** dex_manly#5571
 
-**Last Updated:** September 06, 2022
+**Last Updated:** September 13, 2022
 
 **Most Recent Version:** 1.0.0
 

@@ -2,7 +2,7 @@
 
 **Author:** <a href="zetadaemon">zetadaemon</a>
 
-**Last Updated:** August 14, 2022
+**Last Updated:** September 13, 2022
 
 **Most Recent Version:** 1.0.0
 

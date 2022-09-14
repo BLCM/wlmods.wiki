@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the wlmods Github.  The last update time for
-this site was: **September 08, 2022 05:52 PM +0000 (UTC)**
+this site was: **September 14, 2022 01:38 AM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -15,4 +15,4 @@ and ask for help at [the community Discords](http://borderlandsmodding.com/commu
 # Errors
 
 
-- WARNING: Unknown key "license-url:" in `skruntskrunt/limited-bank/limited-bank-and-backpack.wlhotfix`
+No errors were encountered while generating the wiki.

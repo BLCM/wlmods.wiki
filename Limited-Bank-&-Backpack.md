@@ -4,13 +4,13 @@
 
 **Other Authors:** Phenom, skruntskrunt
 
-**Last Updated:** August 28, 2022
+**Last Updated:** September 13, 2022
 
 **Most Recent Version:** 0.0.1
 
 **In Categories:** <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="Quality%20of%20Life%3A%20Inventory%20Bank%20Changes">Inventory/Bank Changes</a>
 
-**License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+**License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
 ## Download Methods
 
