@@ -6,7 +6,7 @@
 - [[Contributing to WL ModCabinet]]
 - [[Authors]]
 - [[Mod Categories]]
-- [[All Mods]]
+- [[All Mods|all]]
 - [[Wiki Status]]
 
 **Wonderlands Mods**
