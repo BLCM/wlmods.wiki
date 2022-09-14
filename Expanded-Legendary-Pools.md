@@ -4,7 +4,7 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** September 13, 2022
+**Last Updated:** August 12, 2022
 
 **Most Recent Version:** 1.1.0
 
