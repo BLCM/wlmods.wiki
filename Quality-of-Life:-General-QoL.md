@@ -2,6 +2,7 @@
 
 [[Wonderlands Mods]]
 
+- <a href="Always%20Visible%20Challenge%20Icons">Always Visible Challenge Icons</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Overworld%20Movement">Better Overworld Movement</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Visible%20Scrolls">More Visible Scrolls</a>, by <a href="Apocalyptech">Apocalyptech</a>

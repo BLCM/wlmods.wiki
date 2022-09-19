@@ -3,6 +3,7 @@
 [(Go directly to Apocalyptech's BL3 Mods Github mod directory)](https://github.com/BLCM/wlmods/tree/master//Apocalyptech)
 
 
+- <a href="Always%20Visible%20Challenge%20Icons">Always Visible Challenge Icons</a>
 - <a href="Better%20Overworld%20Movement">Better Overworld Movement</a>
 - <a href="Chaos%20Gear%20Spawns%3A%20All%20Ascended">Chaos Gear Spawns: All Ascended</a>
 - <a href="Chaos%20Gear%20Spawns%3A%20All%20Chaotic">Chaos Gear Spawns: All Chaotic</a>
