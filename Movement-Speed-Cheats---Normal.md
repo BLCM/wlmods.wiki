@@ -48,6 +48,14 @@ values.  This could be useful if you want to revert a previously-
 applied movement speed mod without having to quit the game entirely.
 Probably only of interest to mod authors under specific circumstances.
 
+Note that the speed increases affect sliding as well, which includes the
+slides in levels like Tangledrift.  A couple of the slides in Tangledrift
+specifically become very difficult with the "Reasonable" variant, and may
+be nearly impossible with "Extreme."  You're likely to get thrown off
+the slide when cornering, etc.  With Reasonable, at least, they're still
+workable if you jump pretty frequently to use air control to align
+yourself back up, but that may or may not be feasible with Extreme.
+
 [View whole README on Github](https://github.com/BLCM/wlmods/tree/master/Apocalyptech/gameplay_changes/movement_speed_cheats/README.md)
 
 ## Description (from inside mod)
