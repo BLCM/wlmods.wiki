@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** August 01, 2022
+**Last Updated:** September 29, 2022
 
-**Most Recent Version:** 1.0.0
+**Most Recent Version:** 1.1.0
 
 **In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Chaos%20Mode%20Changes">Chaos Mode Changes</a>
 
@@ -49,7 +49,9 @@ Possibly handy if you want to switch back without having to restart the
 game.
 * **Guaranteed** - All dropped gear will have a Chaos level attached to it,
 when in Chaos Mode.  Otherwise, continues to use the stock game weights
-for which one gets spawned.
+for which one gets spawned.  As of the September 2022 patch, by the time
+you get to Chaos 50 or so, you'll actually be slightly better off with
+the default Chaos config, though they even out awhile after that.
 * **No Chaos Gear** - Prevents Chaos-buffed gear from spawning at all.
 Useful if you want to use Chaos Mode as a "simple" difficulty slider,
 without introducing another keep/throw-away factor for gear.
@@ -69,6 +71,9 @@ without introducing another keep/throw-away factor for gear.
 
 
 ## Changelog
+
+**v1.1.0** - Sep 29, 2022
+* Updated with compatibility with today's v1.0.6 Wonderlands patch
 
 **v1.0.0** - Aug 1, 2022
 * Initial release
