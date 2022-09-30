@@ -38,6 +38,7 @@
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>
 - <a href="Short%20Overworld%20Dungeons">Short Overworld Dungeons</a>
+- <a href="Skip%20DLC%20Intros">Skip DLC Intros</a>
 - <a href="Starting%20Gear%3A%20Full%20Loadout">Starting Gear: Full Loadout</a>
 - <a href="Starting%20Gear%3A%20Testing%20Gear">Starting Gear: Testing Gear</a>
 - <a href="Super%20Buff%3A%20Goblin%20Pickaxe">Super Buff: Goblin Pickaxe</a>
