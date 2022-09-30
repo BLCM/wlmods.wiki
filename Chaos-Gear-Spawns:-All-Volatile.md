@@ -2,9 +2,11 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
+**Other Authors:** Apocalyptech, skruntskrunt
+
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** September 29, 2022
+**Last Updated:** September 30, 2022
 
 **Most Recent Version:** 1.1.0
 

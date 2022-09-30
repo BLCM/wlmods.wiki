@@ -12,9 +12,9 @@
 - <a href="Chaos%20Gear%20Spawns%3A%20All%20Volatile">Chaos Gear Spawns: All Volatile</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Chaos%20Gear%20Spawns%3A%20Defaults">Chaos Gear Spawns: Defaults</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Chaos%20Gear%20Spawns%3A%20Guaranteed%20Chaos%20Gear">Chaos Gear Spawns: Guaranteed Chaos Gear</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Chaos%20Gear%20Spawns%3A%20Just%20Regular%20and%20Ascended">Chaos Gear Spawns: Just Regular and Ascended</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Chaos%20Gear%20Spawns%3A%20Just%20Regular%2C%20Primordial%2C%20and%20Ascended">Chaos Gear Spawns: Just Regular, Primordial, and Ascended</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Chaos%20Gear%20Spawns%3A%20No%20Chaos%20Gear">Chaos Gear Spawns: No Chaos Gear</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Chaos%20Gear%20Spawns%3A%20Regular%2083%25%20and%2015%25%20primordial%20and%20Ascended%202%25">Chaos Gear Spawns: Regular 83% and 15% primordial and Ascended 2%</a>, by <a href="skruntskrunt">skruntskrunt</a>
-- <a href="Chaos%20Gear%20Spawns%3A%20Regular%2098%25%20and%20Ascended%202%25">Chaos Gear Spawns: Regular 98% and Ascended 2%</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Cheaper%20SDUs">Cheaper SDUs</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Customization%20Drop%20Rate%3A%20Constant%20%2824x%29">Customization Drop Rate: Constant (24x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Customization%20Drop%20Rate%3A%20Frequent%20%2812x%29">Customization Drop Rate: Frequent (12x)</a>, by <a href="Apocalyptech">Apocalyptech</a>

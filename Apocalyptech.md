@@ -11,6 +11,8 @@
 - <a href="Chaos%20Gear%20Spawns%3A%20All%20Volatile">Chaos Gear Spawns: All Volatile</a>
 - <a href="Chaos%20Gear%20Spawns%3A%20Defaults">Chaos Gear Spawns: Defaults</a>
 - <a href="Chaos%20Gear%20Spawns%3A%20Guaranteed%20Chaos%20Gear">Chaos Gear Spawns: Guaranteed Chaos Gear</a>
+- <a href="Chaos%20Gear%20Spawns%3A%20Just%20Regular%20and%20Ascended">Chaos Gear Spawns: Just Regular and Ascended</a>
+- <a href="Chaos%20Gear%20Spawns%3A%20Just%20Regular%2C%20Primordial%2C%20and%20Ascended">Chaos Gear Spawns: Just Regular, Primordial, and Ascended</a>
 - <a href="Chaos%20Gear%20Spawns%3A%20No%20Chaos%20Gear">Chaos Gear Spawns: No Chaos Gear</a>
 - <a href="Cheaper%20SDUs">Cheaper SDUs</a>
 - <a href="Customization%20Drop%20Rate%3A%20Constant%20%2824x%29">Customization Drop Rate: Constant (24x)</a>
