@@ -15,6 +15,8 @@
 - <a href="Short%20Overworld%20Dungeons">Short Overworld Dungeons</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Skeleton%20Chest%3A%20Free%20Cost">Skeleton Chest: Free Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Skeleton%20Chest%3A%20Money%20Cost">Skeleton Chest: Money Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Skip%20To%20DLC%20Bosses">Skip To DLC Bosses</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Skip%20To%20DLC%20Bosses%3A%20With%20Raging%20Wyborg">Skip To DLC Bosses: With Raging Wyborg</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Starting%20Gear%3A%20Full%20Loadout">Starting Gear: Full Loadout</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Starting%20Gear%3A%20Testing%20Gear">Starting Gear: Testing Gear</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Super%20Buff%3A%20Goblin%20Pickaxe">Super Buff: Goblin Pickaxe</a>, by <a href="Apocalyptech">Apocalyptech</a>

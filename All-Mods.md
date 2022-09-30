@@ -49,6 +49,8 @@
 - <a href="Skeleton%20Chest%3A%20Money%20Cost">Skeleton Chest: Money Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Skill%20Investment%20Increase">Skill Investment Increase</a>, by <a href="DexManly">DexManly</a>
 - <a href="Skip%20DLC%20Intros">Skip DLC Intros</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Skip%20To%20DLC%20Bosses">Skip To DLC Bosses</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Skip%20To%20DLC%20Bosses%3A%20With%20Raging%20Wyborg">Skip To DLC Bosses: With Raging Wyborg</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Spore%20Warden%20Called%20Shot%203%20Stack">Spore Warden Called Shot 3 Stack</a>, by <a href="DexManly">DexManly</a>
 - <a href="StandAlone%20Third%20Person">StandAlone Third Person</a>, by <a href="screen%20names">screen names</a>
 - <a href="Starting%20Gear%3A%20Full%20Loadout">Starting Gear: Full Loadout</a>, by <a href="Apocalyptech">Apocalyptech</a>
