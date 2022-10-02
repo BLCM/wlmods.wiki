@@ -12,24 +12,23 @@
 
 **License:** <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a>
 
-## Download Methods
-
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/wlmods/master/Apocalyptech/gameplay_changes/movement_speed_cheats/movement_speed_cheats_extreme.wlhotfix">B3HM-Compatible URL / Download from Github</a></b>
-<br/>
-<em>(right click and "Save Link As")</em>
+<b><a href="https://github.com/BLCM/wlmods/tree/master/Apocalyptech/gameplay_changes/movement_speed_cheats">View Mod Folder</a></b>
 </td>
 </tr>
 </table>
 
+## Download
+
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/wlmods/tree/master/Apocalyptech/gameplay_changes/movement_speed_cheats">View on Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/wlmods/master/Apocalyptech/gameplay_changes/movement_speed_cheats/movement_speed_cheats_extreme.wlhotfix">Movement Speed Cheats - Extreme Improvements</a></b>
 <br/>
-<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+<em>(right click and "Save Link As", "Copy Link," or create a shortcut by
+dragging it into a folder)</em>
 </td>
 </tr>
 </table>
