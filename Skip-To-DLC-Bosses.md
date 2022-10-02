@@ -27,8 +27,8 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/wlmods/master/Apocalyptech/gameplay_changes/skip_to_dlc_bosses/skip_to_dlc_bosses.wlhotfix">Skip To DLC Bosses</a></b>
 <br/>
-<em>(right click and "Save Link As", "Copy Link," or create a shortcut by
-dragging it into a folder)</em>
+<em>(right click and "Save Link As", "Copy Link," or<br/>
+create a shortcut by dragging it into a folder)</em>
 </td>
 </tr>
 </table>

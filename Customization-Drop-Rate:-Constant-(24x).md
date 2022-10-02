@@ -27,8 +27,8 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/wlmods/master/Apocalyptech/loot_changes/customization_drop_rate/customization_drop_rate_24x.wlhotfix">Customization Drop Rate: Constant (24x)</a></b>
 <br/>
-<em>(right click and "Save Link As", "Copy Link," or create a shortcut by
-dragging it into a folder)</em>
+<em>(right click and "Save Link As", "Copy Link," or<br/>
+create a shortcut by dragging it into a folder)</em>
 </td>
 </tr>
 </table>

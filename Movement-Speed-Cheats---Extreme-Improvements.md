@@ -27,8 +27,8 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/wlmods/master/Apocalyptech/gameplay_changes/movement_speed_cheats/movement_speed_cheats_extreme.wlhotfix">Movement Speed Cheats - Extreme Improvements</a></b>
 <br/>
-<em>(right click and "Save Link As", "Copy Link," or create a shortcut by
-dragging it into a folder)</em>
+<em>(right click and "Save Link As", "Copy Link," or<br/>
+create a shortcut by dragging it into a folder)</em>
 </td>
 </tr>
 </table>

@@ -27,8 +27,8 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/wlmods/master/Apocalyptech/gear_changes/morph_a_gun/morph_a_gun_world_drops.wlhotfix">Morph-A-Gun™ 2000: World Drops Edition</a></b>
 <br/>
-<em>(right click and "Save Link As", "Copy Link," or create a shortcut by
-dragging it into a folder)</em>
+<em>(right click and "Save Link As", "Copy Link," or<br/>
+create a shortcut by dragging it into a folder)</em>
 </td>
 </tr>
 </table>
