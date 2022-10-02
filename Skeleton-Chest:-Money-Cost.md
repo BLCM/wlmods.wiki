@@ -27,8 +27,8 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/wlmods/master/DexManly/economy/SkeletonChest/SkeletonChest_MoneyCost.wlhotfix">Skeleton Chest: Money Cost</a></b>
 <br/>
-<em>(right click and "Save Link As", "Copy Link," or<br/>
-create a shortcut by dragging it into a folder)</em>
+<em>OHL (local file): Right click and "Save Link As"<br/>
+OHL (web loading): Create a shortcut by dragging into a folder</em>
 </td>
 </tr>
 </table>

@@ -29,8 +29,8 @@
 <td align="center">
 <b><a href="https://raw.githubusercontent.com/BLCM/wlmods/master/Apocalyptech/loot_changes/chaos_gear_spawns/chaos_gear_spawns_guaranteed.wlhotfix">Chaos Gear Spawns: Guaranteed Chaos Gear</a></b>
 <br/>
-<em>(right click and "Save Link As", "Copy Link," or<br/>
-create a shortcut by dragging it into a folder)</em>
+<em>OHL (local file): Right click and "Save Link As"<br/>
+OHL (web loading): Create a shortcut by dragging into a folder</em>
 </td>
 </tr>
 </table>
