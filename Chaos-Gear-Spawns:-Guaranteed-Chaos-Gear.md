@@ -6,9 +6,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** September 30, 2022
+**Last Updated:** October 03, 2022
 
-**Most Recent Version:** 1.1.0
+**Most Recent Version:** 1.1.1
 
 **In Categories:** <a href="General%20Gameplay%20and%20Balance%3A%20Chaos%20Mode%20Changes">Chaos Mode Changes</a>
 
@@ -60,6 +60,10 @@ without introducing another keep/throw-away factor for gear.
 * **All Volatile** - All dropped gear will be Volatile, in Chaos Mode.
 * **All Primordial** - All dropped gear will be Primordial, in Chaos Mode.
 * **All Ascended** - All dropped gear will be Ascended, in Chaos Mode.
+* **Just Regular and Ascended** - Restricts drops to either normal or
+Ascended.
+* **Just Regular, Primordial, and Ascended** - Restricts drops to be
+normal, Primordial, or Ascended.
 
 [View whole README on Github](https://github.com/BLCM/wlmods/tree/master/Apocalyptech/loot_changes/chaos_gear_spawns/README.md)
 
@@ -75,6 +79,16 @@ without introducing another keep/throw-away factor for gear.
 
 
 ## Changelog
+
+**v1.1.1** - Oct 3, 2022
+* Removed setting of "catchup" variables internally, which are actually
+used to specify how many Chaos levels are gained with each chamber.
+Setting them in here might've gotten in the way of future mods, by
+accident.
+
+*(no version number change)* - Sep 30, 2022
+* Added "Just Regular and Ascended" and "Just Regular, Primordial, and
+Ascended" variants, from skruntskrunt
 
 **v1.1.0** - Sep 29, 2022
 * Updated with compatibility with today's v1.0.6 Wonderlands patch
