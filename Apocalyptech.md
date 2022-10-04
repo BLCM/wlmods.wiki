@@ -24,6 +24,7 @@
 - <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>
 - <a href="Free%20Respawn">Free Respawn</a>
 - <a href="Free%20Respec">Free Respec</a>
+- <a href="Guaranteed%20Boss%20Drops">Guaranteed Boss Drops</a>
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>
 - <a href="More%20Elemental%20Weapons">More Elemental Weapons</a>
 - <a href="More%20Visible%20Scrolls">More Visible Scrolls</a>
@@ -38,6 +39,7 @@
 - <a href="No%20Reload%20Notification">No Reload Notification</a>
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>
+- <a href="Randomized%20Boss%20Drops">Randomized Boss Drops</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>
 - <a href="Short%20Overworld%20Dungeons">Short Overworld Dungeons</a>
 - <a href="Skip%20DLC%20Intros">Skip DLC Intros</a>

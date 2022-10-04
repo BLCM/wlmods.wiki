@@ -27,6 +27,7 @@
 - <a href="Free%20Reroll">Free Reroll</a>, by <a href="zetadaemon">zetadaemon</a>
 - <a href="Free%20Respawn">Free Respawn</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Respec">Free Respec</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Guaranteed%20Boss%20Drops">Guaranteed Boss Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Limited%20Bank%20%26%20Backpack">Limited Bank &amp; Backpack</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Elemental%20Weapons">More Elemental Weapons</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -43,6 +44,7 @@
 - <a href="No%20Reload%20Notification">No Reload Notification</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Randomized%20Boss%20Drops">Randomized Boss Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Short%20Overworld%20Dungeons">Short Overworld Dungeons</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Skeleton%20Chest%3A%20Free%20Cost">Skeleton Chest: Free Cost</a>, by <a href="DexManly">DexManly</a>
