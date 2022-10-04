@@ -45,6 +45,7 @@
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Randomized%20Boss%20Drops">Randomized Boss Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Randomized%20Mission%20Rewards">Randomized Mission Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Short%20Overworld%20Dungeons">Short Overworld Dungeons</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Skeleton%20Chest%3A%20Free%20Cost">Skeleton Chest: Free Cost</a>, by <a href="DexManly">DexManly</a>

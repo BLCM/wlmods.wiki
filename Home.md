@@ -14,6 +14,7 @@ starting point.
 - General Gameplay and Balance
   - <a href="General%20Gameplay%20and%20Balance%3A%20Chaos%20Mode%20Changes">Chaos Mode Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Encounter%20Changes">Encounter Changes</a>
+  - <a href="General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Economy%20Changes">Economy Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Randomizers">Randomizers</a>
