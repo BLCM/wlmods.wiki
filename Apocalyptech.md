@@ -25,6 +25,7 @@
 - <a href="Free%20Respawn">Free Respawn</a>
 - <a href="Free%20Respec">Free Respec</a>
 - <a href="Guaranteed%20Boss%20Drops">Guaranteed Boss Drops</a>
+- <a href="Guaranteed%20Enchantments">Guaranteed Enchantments</a>
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>
 - <a href="More%20Elemental%20Weapons">More Elemental Weapons</a>
 - <a href="More%20Visible%20Scrolls">More Visible Scrolls</a>

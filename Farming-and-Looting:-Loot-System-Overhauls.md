@@ -7,6 +7,7 @@
 - <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Faster%20Wheel%20Of%20Fate%20%284X%29">Faster Wheel Of Fate (4X)</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Guaranteed%20Boss%20Drops">Guaranteed Boss Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Guaranteed%20Enchantments">Guaranteed Enchantments</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Loot%20Luck%3A%20Better%20Loot%20Edition">No Loot Luck: Better Loot Edition</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>, by <a href="Apocalyptech">Apocalyptech</a>
 
