@@ -22,6 +22,7 @@
 - <a href="Customization%20Drop%20Rate%3A%20None">Customization Drop Rate: None</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Early%20Overworld%20Abilities">Early Overworld Abilities</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Enchantment-Spawning%20Tweaks">Enchantment-Spawning Tweaks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Faster%20Wheel%20Of%20Fate%20%284X%29">Faster Wheel Of Fate (4X)</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Free%20Reroll">Free Reroll</a>, by <a href="zetadaemon">zetadaemon</a>

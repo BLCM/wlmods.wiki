@@ -21,6 +21,7 @@
 - <a href="Customization%20Drop%20Rate%3A%20None">Customization Drop Rate: None</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>
 - <a href="Early%20Overworld%20Abilities">Early Overworld Abilities</a>
+- <a href="Enchantment-Spawning%20Tweaks">Enchantment-Spawning Tweaks</a>
 - <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>
 - <a href="Free%20Respawn">Free Respawn</a>
 - <a href="Free%20Respec">Free Respec</a>

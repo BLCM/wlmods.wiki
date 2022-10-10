@@ -23,6 +23,7 @@
   - <a href="Classes%20and%20Skills%3A%20Other%20Class%20Changes">Other Class Changes</a>
 - Weapons/Gear
   - <a href="Weapons%20Gear%3A%20General">General</a>
+  - <a href="Weapons%20Gear%3A%20Enchantments">Enchantments</a>
   - <a href="Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
   - <a href="Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
   - <a href="Weapons%20Gear%3A%20Melee%20Weapons">Melee Weapons</a>
