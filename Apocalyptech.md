@@ -45,6 +45,7 @@
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>
 - <a href="Randomized%20Boss%20Drops">Randomized Boss Drops</a>
 - <a href="Randomized%20Mission%20Rewards">Randomized Mission Rewards</a>
+- <a href="Red%20Chest%20Timer%20Reset">Red Chest Timer Reset</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>
 - <a href="Short%20Overworld%20Dungeons">Short Overworld Dungeons</a>
 - <a href="Skip%20DLC%20Intros">Skip DLC Intros</a>
