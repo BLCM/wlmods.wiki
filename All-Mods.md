@@ -30,6 +30,7 @@
 - <a href="Free%20Respec">Free Respec</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Guaranteed%20Boss%20Drops">Guaranteed Boss Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Guaranteed%20Enchantments">Guaranteed Enchantments</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Guaranteed%20Gear%20Drops">Guaranteed Gear Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infinite%20Slide">Infinite Slide</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Limited%20Bank%20%26%20Backpack">Limited Bank &amp; Backpack</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
