@@ -49,6 +49,7 @@
 - <a href="Red%20Chest%20Timer%20Reset">Red Chest Timer Reset</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>
 - <a href="Short%20Overworld%20Dungeons">Short Overworld Dungeons</a>
+- <a href="Show%20Att%20Values">Show Att Values</a>
 - <a href="Skip%20DLC%20Intros">Skip DLC Intros</a>
 - <a href="Skip%20To%20DLC%20Bosses">Skip To DLC Bosses</a>
 - <a href="Skip%20To%20DLC%20Bosses%3A%20With%20Raging%20Wyborg">Skip To DLC Bosses: With Raging Wyborg</a>

@@ -54,6 +54,7 @@
 - <a href="Red%20Chest%20Timer%20Reset">Red Chest Timer Reset</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Short%20Overworld%20Dungeons">Short Overworld Dungeons</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Show%20Att%20Values">Show Att Values</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Skeleton%20Chest%3A%20Free%20Cost">Skeleton Chest: Free Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Skeleton%20Chest%3A%20Money%20Cost">Skeleton Chest: Money Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Skill%20Investment%20Increase">Skill Investment Increase</a>, by <a href="DexManly">DexManly</a>
