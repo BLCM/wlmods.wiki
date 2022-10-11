@@ -60,3 +60,4 @@
 - <a href="Testing%20Loot%20Drops">Testing Loot Drops</a>
 - <a href="Torgue%20ARs%3A%20Full%20Auto">Torgue ARs: Full Auto</a>
 - <a href="Uniques%20Are%20Legendary">Uniques Are Legendary</a>
+- <a href="Visible%20BPChar%20Names">Visible BPChar Names</a>

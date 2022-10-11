@@ -72,6 +72,7 @@
 - <a href="Uniq%20Dungeon%3A%20seed%20327897039">Uniq Dungeon: seed 327897039</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Uniques%20Are%20Legendary">Uniques Are Legendary</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Unrestricted%20Skilltrees">Unrestricted Skilltrees</a>, by <a href="DexManly">DexManly</a>
+- <a href="Visible%20BPChar%20Names">Visible BPChar Names</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Wheel%20of%20Fate%3A%20Free%20Cost">Wheel of Fate: Free Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Wheel%20of%20Fate%3A%20Money%20Cost">Wheel of Fate: Money Cost</a>, by <a href="DexManly">DexManly</a>
 
