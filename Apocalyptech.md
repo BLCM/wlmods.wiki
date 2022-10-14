@@ -15,6 +15,7 @@
 - <a href="Chaos%20Gear%20Spawns%3A%20Just%20Regular%2C%20Primordial%2C%20and%20Ascended">Chaos Gear Spawns: Just Regular, Primordial, and Ascended</a>
 - <a href="Chaos%20Gear%20Spawns%3A%20No%20Chaos%20Gear">Chaos Gear Spawns: No Chaos Gear</a>
 - <a href="Cheaper%20SDUs">Cheaper SDUs</a>
+- <a href="Closer%20Destruction%20Rains%20From%20The%20Heavens">Closer Destruction Rains From The Heavens</a>
 - <a href="Customization%20Drop%20Rate%3A%20Constant%20%2824x%29">Customization Drop Rate: Constant (24x)</a>
 - <a href="Customization%20Drop%20Rate%3A%20Frequent%20%2812x%29">Customization Drop Rate: Frequent (12x)</a>
 - <a href="Customization%20Drop%20Rate%3A%20Improved%20%286x%29">Customization Drop Rate: Improved (6x)</a>
