@@ -59,7 +59,7 @@ has been picked up.
 ## Screenshots
 
 
-[![screenshot](https://raw.githubusercontent.com/BLCM/wlmods/master/Apocalyptech/gameplay_changes/closer_destruction_rains/screenshot.png)](https://raw.githubusercontent.com/BLCM/wlmods/master/Apocalyptech/gameplay_changes/closer_destruction_rains/screenshot.png)
+[![screenshot](https://raw.githubusercontent.com/BLCM/wlmods/master/Apocalyptech/qol/closer_destruction_rains/screenshot.png)](https://raw.githubusercontent.com/BLCM/wlmods/master/Apocalyptech/qol/closer_destruction_rains/screenshot.png)
 
 
 
