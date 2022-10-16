@@ -22,6 +22,7 @@
 - <a href="Customization%20Drop%20Rate%3A%20Improved%20%286x%29">Customization Drop Rate: Improved (6x)</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Customization%20Drop%20Rate%3A%20None">Customization Drop Rate: None</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Early%20Bloomer">Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Early%20Destruction%20Rains%20From%20The%20Heavens">Early Destruction Rains From The Heavens</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Early%20Overworld%20Abilities">Early Overworld Abilities</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Enchantment-Spawning%20Tweaks">Enchantment-Spawning Tweaks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>, by <a href="Apocalyptech">Apocalyptech</a>
