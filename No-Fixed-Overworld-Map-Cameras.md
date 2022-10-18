@@ -35,9 +35,7 @@ OHL (web loading): Create a shortcut by dragging into a folder</em>
 
 ## README
 
-This catchily-named mod prevents the Overworld camera from becoming fixed-view
-when approaching (or leaving) map entrances.  It does *not* remove the fixed
-camera segments which happen during quest interactions, etc.
+This catchily-named mod prevents the Overworld camera from becoming fixed-view when approaching (or leaving) map entrances.  It does *not* remove the fixed camera segments which happen during quest interactions, etc.
 
 [View whole README on Github](https://github.com/BLCM/wlmods/tree/master/Apocalyptech/qol/no_fixed_overworld_map_cameras/README.md)
 
@@ -53,3 +51,4 @@ camera segments which happen during quest interactions, etc.
 ## Changelog
 
 **v1.0.0** - Oct 18, 2022
+* Initial release
