@@ -6,6 +6,7 @@
 - <a href="Barf%20Bunnies%20Same%20Loot%2C%20Less%20Pulls">Barf Bunnies Same Loot, Less Pulls</a>, by <a href="skruntskrunt">skruntskrunt</a>
 - <a href="Better%20Overworld%20Movement">Better Overworld Movement</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Passives">Better Passives</a>, by <a href="zetadaemon">zetadaemon</a>
+- <a href="Cash%204%20Teeth%3A%20Goblin%20Teeth%20Loot%20Bars">Cash 4 Teeth: Goblin Teeth Loot Bars</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Chaos%20Gear%20Spawns%3A%20All%20Ascended">Chaos Gear Spawns: All Ascended</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Chaos%20Gear%20Spawns%3A%20All%20Chaotic">Chaos Gear Spawns: All Chaotic</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Chaos%20Gear%20Spawns%3A%20All%20Primordial">Chaos Gear Spawns: All Primordial</a>, by <a href="Apocalyptech">Apocalyptech</a>

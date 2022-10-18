@@ -5,6 +5,7 @@
 
 - <a href="Always%20Visible%20Challenge%20Icons">Always Visible Challenge Icons</a>
 - <a href="Better%20Overworld%20Movement">Better Overworld Movement</a>
+- <a href="Cash%204%20Teeth%3A%20Goblin%20Teeth%20Loot%20Bars">Cash 4 Teeth: Goblin Teeth Loot Bars</a>
 - <a href="Chaos%20Gear%20Spawns%3A%20All%20Ascended">Chaos Gear Spawns: All Ascended</a>
 - <a href="Chaos%20Gear%20Spawns%3A%20All%20Chaotic">Chaos Gear Spawns: All Chaotic</a>
 - <a href="Chaos%20Gear%20Spawns%3A%20All%20Primordial">Chaos Gear Spawns: All Primordial</a>

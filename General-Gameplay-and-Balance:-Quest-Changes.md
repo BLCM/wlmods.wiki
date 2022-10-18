@@ -2,6 +2,7 @@
 
 [[Wonderlands Mods]]
 
+- <a href="Cash%204%20Teeth%3A%20Goblin%20Teeth%20Loot%20Bars">Cash 4 Teeth: Goblin Teeth Loot Bars</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Closer%20Destruction%20Rains%20From%20The%20Heavens">Closer Destruction Rains From The Heavens</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Early%20Destruction%20Rains%20From%20The%20Heavens">Early Destruction Rains From The Heavens</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Randomized%20Mission%20Rewards">Randomized Mission Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
