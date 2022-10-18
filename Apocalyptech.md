@@ -42,6 +42,7 @@
 - <a href="Movement%20Speed%20Cheats%20-%20Normal">Movement Speed Cheats - Normal</a>
 - <a href="Movement%20Speed%20Cheats%20-%20Reasonable%20Improvements">Movement Speed Cheats - Reasonable Improvements</a>
 - <a href="No%20Blacksmith%20Hammers">No Blacksmith Hammers</a>
+- <a href="No%20Fixed%20Overworld%20Map%20Cameras">No Fixed Overworld Map Cameras</a>
 - <a href="No%20Loot%20Luck%3A%20Better%20Loot%20Edition">No Loot Luck: Better Loot Edition</a>
 - <a href="No%20Reload%20Notification">No Reload Notification</a>
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>
