@@ -53,7 +53,7 @@ sparkly bits!
 ## Screenshots
 
 
-[![screenshot](https://raw.githubusercontent.com/BLCM/wlmods/master/Apocalyptech/qol/forgery_ore_objective_icons/ore.png)](https://raw.githubusercontent.com/BLCM/wlmods/master/Apocalyptech/qol/forgery_ore_objective_icons/ore.png)
+[![screenshot](https://raw.githubusercontent.com/BLCM/wlmods/main/Apocalyptech/qol/forgery_ore_objective_icons/ore.jpg)](https://raw.githubusercontent.com/BLCM/wlmods/main/Apocalyptech/qol/forgery_ore_objective_icons/ore.jpg)
 
 
 
