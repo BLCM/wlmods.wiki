@@ -6,6 +6,7 @@
 - <a href="Better%20Overworld%20Movement">Better Overworld Movement</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Cash%204%20Teeth%3A%20Goblin%20Teeth%20Loot%20Bars">Cash 4 Teeth: Goblin Teeth Loot Bars</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Closer%20Destruction%20Rains%20From%20The%20Heavens">Closer Destruction Rains From The Heavens</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Forgery%3A%20Ore%20Objective%20Icons">Forgery: Ore Objective Icons</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Visible%20Scrolls">More Visible Scrolls</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Blacksmith%20Hammers">No Blacksmith Hammers</a>, by <a href="Apocalyptech">Apocalyptech</a>
