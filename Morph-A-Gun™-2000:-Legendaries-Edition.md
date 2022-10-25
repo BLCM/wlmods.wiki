@@ -4,9 +4,9 @@
 
 **Contact:** https://apocalyptech.com/contact.php
 
-**Last Updated:** August 12, 2022
+**Last Updated:** October 25, 2022
 
-**Most Recent Version:** 1.1.0
+**Most Recent Version:** 1.2.0
 
 **In Categories:** <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Other%3A%20Joke%20Mods">Joke Mods</a>
 
@@ -81,7 +81,16 @@ carefully about that in the first place, you monster.
     Setting Weapon-Spawn Loot Pools
 
 
+## Video Videos
+
+- https://www.youtube.com/watch?v=KVyltuApLAg
+
+
 ## Changelog
+
+**v1.2.0** - Oct 25, 2022
+* Fixed non-elemental guns -- turns out that had been broken since the
+DLC4 release!
 
 **v1.1.0** - Aug 12, 2022
 * Updated with new DLC4 gear
