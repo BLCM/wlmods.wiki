@@ -50,6 +50,7 @@
 - <a href="Movement%20Speed%20Cheats%20-%20Reasonable%20Improvements">Movement Speed Cheats - Reasonable Improvements</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Base%20Crit">No Base Crit</a>, by <a href="DexManly">DexManly</a>
 - <a href="No%20Blacksmith%20Hammers">No Blacksmith Hammers</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20DLC%20Gear%20Unlocked%20Notices">No DLC Gear Unlocked Notices</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Fixed%20Overworld%20Map%20Cameras">No Fixed Overworld Map Cameras</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Loot%20Luck%3A%20Better%20Loot%20Edition">No Loot Luck: Better Loot Edition</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Reload%20Notification">No Reload Notification</a>, by <a href="Apocalyptech">Apocalyptech</a>

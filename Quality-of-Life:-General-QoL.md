@@ -10,6 +10,7 @@
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Visible%20Scrolls">More Visible Scrolls</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Blacksmith%20Hammers">No Blacksmith Hammers</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20DLC%20Gear%20Unlocked%20Notices">No DLC Gear Unlocked Notices</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Fixed%20Overworld%20Map%20Cameras">No Fixed Overworld Map Cameras</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Reload%20Notification">No Reload Notification</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>, by <a href="Apocalyptech">Apocalyptech</a>
