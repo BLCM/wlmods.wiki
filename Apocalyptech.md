@@ -34,6 +34,7 @@
 - <a href="Guaranteed%20Gear%20Drops">Guaranteed Gear Drops</a>
 - <a href="In%20The%20Belly%20Is%20A%20Beast%3A%20Abridged">In The Belly Is A Beast: Abridged</a>
 - <a href="Infinite%20Slide">Infinite Slide</a>
+- <a href="Less%20Annoying%20Goblins">Less Annoying Goblins</a>
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>
 - <a href="More%20Elemental%20Weapons">More Elemental Weapons</a>
 - <a href="More%20Visible%20Scrolls">More Visible Scrolls</a>

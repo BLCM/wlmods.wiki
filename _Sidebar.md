@@ -33,6 +33,8 @@
   - <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
   - <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
   - <a href="Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>
+- Enemies
+  - <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>
 - Maps and Public Transport
   - <a href="Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 - Audio and Visual
