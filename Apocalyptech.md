@@ -52,6 +52,7 @@
 - <a href="No%20Reload%20Notification">No Reload Notification</a>
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>
+- <a href="Quick%20Changes%20Everywhere">Quick Changes Everywhere</a>
 - <a href="Randomized%20Boss%20Drops">Randomized Boss Drops</a>
 - <a href="Randomized%20Mission%20Rewards">Randomized Mission Rewards</a>
 - <a href="Red%20Chest%20Timer%20Reset">Red Chest Timer Reset</a>

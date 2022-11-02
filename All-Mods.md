@@ -57,6 +57,7 @@
 - <a href="No%20Reload%20Notification">No Reload Notification</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Quick%20Changes%20Everywhere">Quick Changes Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Randomized%20Boss%20Drops">Randomized Boss Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Randomized%20Mission%20Rewards">Randomized Mission Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Red%20Chest%20Timer%20Reset">Red Chest Timer Reset</a>, by <a href="Apocalyptech">Apocalyptech</a>
