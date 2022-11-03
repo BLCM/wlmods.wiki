@@ -28,6 +28,7 @@
 - <a href="Enchantment-Spawning%20Tweaks">Enchantment-Spawning Tweaks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Faster%20Wheel%20Of%20Fate%20%284X%29">Faster Wheel Of Fate (4X)</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Force%20Enemy%20Spawns">Force Enemy Spawns</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Forgery%3A%20Ore%20Objective%20Icons">Forgery: Ore Objective Icons</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Reroll">Free Reroll</a>, by <a href="zetadaemon">zetadaemon</a>
 - <a href="Free%20Respawn">Free Respawn</a>, by <a href="Apocalyptech">Apocalyptech</a>

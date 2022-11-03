@@ -26,6 +26,7 @@
 - <a href="Early%20Overworld%20Abilities">Early Overworld Abilities</a>
 - <a href="Enchantment-Spawning%20Tweaks">Enchantment-Spawning Tweaks</a>
 - <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>
+- <a href="Force%20Enemy%20Spawns">Force Enemy Spawns</a>
 - <a href="Forgery%3A%20Ore%20Objective%20Icons">Forgery: Ore Objective Icons</a>
 - <a href="Free%20Respawn">Free Respawn</a>
 - <a href="Free%20Respec">Free Respec</a>
