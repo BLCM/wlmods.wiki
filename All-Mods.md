@@ -4,6 +4,7 @@
 
 - <a href="Always%20Visible%20Challenge%20Icons">Always Visible Challenge Icons</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Barf%20Bunnies%20Same%20Loot%2C%20Less%20Pulls">Barf Bunnies Same Loot, Less Pulls</a>, by <a href="skruntskrunt">skruntskrunt</a>
+- <a href="Better%20Loot">Better Loot</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Overworld%20Movement">Better Overworld Movement</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Better%20Passives">Better Passives</a>, by <a href="zetadaemon">zetadaemon</a>
 - <a href="Cash%204%20Teeth%3A%20Goblin%20Teeth%20Loot%20Bars">Cash 4 Teeth: Goblin Teeth Loot Bars</a>, by <a href="Apocalyptech">Apocalyptech</a>
