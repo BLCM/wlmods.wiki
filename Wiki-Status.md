@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the wlmods Github.  The last update time for
-this site was: **November 17, 2022 04:15 PM +0000 (UTC)**
+this site was: **January 24, 2023 11:08 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
