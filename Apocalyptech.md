@@ -27,6 +27,7 @@
 - <a href="Early%20Overworld%20Abilities">Early Overworld Abilities</a>
 - <a href="Enchantment-Spawning%20Tweaks">Enchantment-Spawning Tweaks</a>
 - <a href="Expanded%20Legendary%20Pools">Expanded Legendary Pools</a>
+- <a href="Fix%20Broken%20Loot%20Patterns">Fix Broken Loot Patterns</a>
 - <a href="Force%20Enemy%20Spawns%3A%20BPchar_GoblinBarrel">Force Enemy Spawns: BPchar_GoblinBarrel</a>
 - <a href="Forgery%3A%20Ore%20Objective%20Icons">Forgery: Ore Objective Icons</a>
 - <a href="Free%20Respawn">Free Respawn</a>
