@@ -32,12 +32,15 @@
 - <a href="Fix%20Broken%20Loot%20Patterns">Fix Broken Loot Patterns</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Force%20Enemy%20Spawns%3A%20BPchar_GoblinBarrel">Force Enemy Spawns: BPchar_GoblinBarrel</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Forgery%3A%20Ore%20Objective%20Icons">Forgery: Ore Objective Icons</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fragile%20Containers">Fragile Containers</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Reroll">Free Reroll</a>, by <a href="zetadaemon">zetadaemon</a>
 - <a href="Free%20Respawn">Free Respawn</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Respec">Free Respec</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Full%20Poems%20On%20Pickup">Full Poems On Pickup</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Guaranteed%20Boss%20Drops">Guaranteed Boss Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Guaranteed%20Enchantments">Guaranteed Enchantments</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Guaranteed%20Gear%20Drops">Guaranteed Gear Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Gumbo%20No.%205%3A%20Veggie%20Objective%20Icons">Gumbo No. 5: Veggie Objective Icons</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="In%20The%20Belly%20Is%20A%20Beast%3A%20Abridged">In The Belly Is A Beast: Abridged</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infinite%20Slide">Infinite Slide</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Less%20Annoying%20Goblins">Less Annoying Goblins</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -61,6 +64,7 @@
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Photo%20Mode%20Unlock">Photo Mode Unlock</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Quick%20Changes%20Everywhere">Quick Changes Everywhere</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Quick%20Chaos%20Chamber%20Loot%20Room">Quick Chaos Chamber Loot Room</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Randomized%20Boss%20Drops">Randomized Boss Drops</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Randomized%20Mission%20Rewards">Randomized Mission Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Red%20Chest%20Timer%20Reset">Red Chest Timer Reset</a>, by <a href="Apocalyptech">Apocalyptech</a>

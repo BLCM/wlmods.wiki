@@ -2,6 +2,7 @@
 
 [[Wonderlands Mods]]
 
+- <a href="Fragile%20Containers">Fragile Containers</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Red%20Chest%20Timer%20Reset">Red Chest Timer Reset</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Skeleton%20Chest%3A%20Free%20Cost">Skeleton Chest: Free Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Skeleton%20Chest%3A%20Money%20Cost">Skeleton Chest: Money Cost</a>, by <a href="DexManly">DexManly</a>

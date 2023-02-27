@@ -7,6 +7,9 @@
 - <a href="Cash%204%20Teeth%3A%20Goblin%20Teeth%20Loot%20Bars">Cash 4 Teeth: Goblin Teeth Loot Bars</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Closer%20Destruction%20Rains%20From%20The%20Heavens">Closer Destruction Rains From The Heavens</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Forgery%3A%20Ore%20Objective%20Icons">Forgery: Ore Objective Icons</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Fragile%20Containers">Fragile Containers</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Full%20Poems%20On%20Pickup">Full Poems On Pickup</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Gumbo%20No.%205%3A%20Veggie%20Objective%20Icons">Gumbo No. 5: Veggie Objective Icons</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Less%20Annoying%20Goblins">Less Annoying Goblins</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mega%20TimeSaver%20XL">Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Visible%20Scrolls">More Visible Scrolls</a>, by <a href="Apocalyptech">Apocalyptech</a>
