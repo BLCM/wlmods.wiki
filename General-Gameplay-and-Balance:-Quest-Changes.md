@@ -10,4 +10,5 @@
 - <a href="In%20The%20Belly%20Is%20A%20Beast%3A%20Abridged">In The Belly Is A Beast: Abridged</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20DLC%20Gear%20Unlocked%20Notices">No DLC Gear Unlocked Notices</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Randomized%20Mission%20Rewards">Randomized Mission Rewards</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Wonderlands%20Redux">Wonderlands Redux</a>, by <a href="Redux">Redux</a>
 

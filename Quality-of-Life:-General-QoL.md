@@ -22,4 +22,5 @@
 - <a href="Red%20Text%20Explainer">Red Text Explainer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Skip%20DLC%20Intros">Skip DLC Intros</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="StandAlone%20Third%20Person">StandAlone Third Person</a>, by <a href="screen%20names">screen names</a>
+- <a href="Wonderlands%20Redux">Wonderlands Redux</a>, by <a href="Redux">Redux</a>
 

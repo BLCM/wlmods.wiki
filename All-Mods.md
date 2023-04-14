@@ -92,4 +92,5 @@
 - <a href="Visible%20BPChar%20Names">Visible BPChar Names</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Wheel%20of%20Fate%3A%20Free%20Cost">Wheel of Fate: Free Cost</a>, by <a href="DexManly">DexManly</a>
 - <a href="Wheel%20of%20Fate%3A%20Money%20Cost">Wheel of Fate: Money Cost</a>, by <a href="DexManly">DexManly</a>
+- <a href="Wonderlands%20Redux">Wonderlands Redux</a>, by <a href="Redux">Redux</a>
 

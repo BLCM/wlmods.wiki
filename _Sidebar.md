@@ -10,9 +10,13 @@
 - [[Wiki Status]]
 
 **Wonderlands Mods**
+- <a href="Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>
 - General Gameplay and Balance
+  - <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
+  - <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Chaos%20Mode%20Changes">Chaos Mode Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Encounter%20Changes">Encounter Changes</a>
+  - <a href="General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Economy%20Changes">Economy Changes</a>
   - <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
@@ -33,17 +37,24 @@
   - <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
   - <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
   - <a href="Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>
+  - <a href="Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
+  - <a href="Farming%20and%20Looting%3A%20Quest%20Rewards">Quest Rewards</a>
+  - <a href="Farming%20and%20Looting%3A%20Other%20Loot%20Sources">Other Loot Sources</a>
 - Enemies
+  - <a href="Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>
   - <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>
 - Maps and Public Transport
   - <a href="Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 - Audio and Visual
   - <a href="Audio%20and%20Visual%3A%20UI%20Changes">UI Changes</a>
+  - <a href="Audio%20and%20Visual%3A%20Text%20Changes">Text Changes</a>
 - Quality of Life
   - <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
+  - <a href="Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>
   - <a href="Quality%20of%20Life%3A%20Inventory%20Bank%20Changes">Inventory/Bank Changes</a>
 - Other
   - <a href="Other%3A%20Bugfixes">Bugfixes</a>
   - <a href="Other%3A%20Cheat%20Mods">Cheat Mods</a>
+  - <a href="Other%3A%20Mod%20Packs">Mod Packs</a>
   - <a href="Other%3A%20Joke%20Mods">Joke Mods</a>
   - <a href="Other%3A%20Resource%20Mods">Resource Mods</a>

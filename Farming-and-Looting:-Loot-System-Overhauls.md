@@ -12,4 +12,5 @@
 - <a href="Guaranteed%20Enchantments">Guaranteed Enchantments</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Loot%20Luck%3A%20Better%20Loot%20Edition">No Loot Luck: Better Loot Edition</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Wasted%20Equipment">No Wasted Equipment</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Wonderlands%20Redux">Wonderlands Redux</a>, by <a href="Redux">Redux</a>
 
