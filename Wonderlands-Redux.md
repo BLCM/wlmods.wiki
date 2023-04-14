@@ -2,7 +2,7 @@
 
 **Author:** <a href="Redux">Redux</a>
 
-**Contact (Discord):** https://discord.gg/yp74FT2ueT
+**Contact & Feedback:** <a href="https://discord.gg/yp74FT2ueT" > Discord Server</a>
 
 **Last Updated:** April 14, 2023
 
