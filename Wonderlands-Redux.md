@@ -39,7 +39,7 @@ OHL (web loading): Create a shortcut by dragging into a folder</em>
 <tr>
 <td align="center">
 <b>Required Pakfile:</b>
-<a href="https://drive.google.com/file/d/1R6FTOFNsNd7SmFYTrTwbeReszrpG55sA/view?usp=share_link">https://drive.google.com/file/d/1R6FTOFNsNd7SmFYTrTwbeReszrpG55sA/view?usp=share_link</a>
+<a href="https://drive.google.com/file/d/1R6FTOFNsNd7SmFYTrTwbeReszrpG55sA/view?usp=share_link"><tt>Redux_99_P</tt></a>
 <br/>
 Pakfiles should be stored in an <tt>OakGame\Content\Paks\~mods</tt> directory <em>(create it if
 needed)</em>.
