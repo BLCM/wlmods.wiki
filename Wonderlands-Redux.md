@@ -76,8 +76,7 @@ needed)</em>.
     
     Launch Patchnotes: https://wonderlandsredux.fandom.com/wiki/Main_Changes
     Redux v1.0.1 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Patch_1.0.1
-    
-    URL=https://raw.githubusercontent.com/Wonderlands-Redux/ReduxDownloads/main/Redux.wlhotfix
+
 
 
 ## Video Videos
