@@ -2,11 +2,11 @@
 
 **Author:** <a href="Redux">Redux</a>
 
-**Contact & Feedback:** <a href="https://discord.gg/yp74FT2ueT" > Discord Server</a>
+**Contact (Discord):** https://discord.gg/yp74FT2ueT
 
-**Last Updated:** April 22, 2023
+**Last Updated:** April 23, 2023
 
-**Most Recent Version:** 1.0.3
+**Most Recent Version:** Auto-Update
 
 **In Categories:** <a href="Other%3A%20Bugfixes">Bugfixes</a>, <a href="Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Economy%20Changes">Economy Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>, <a href="Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="Weapons%20Gear%3A%20General">General</a>, <a href="Quality%20of%20Life%3A%20Inventory%20Bank%20Changes">Inventory/Bank Changes</a>, <a href="Farming%20and%20Looting%3A%20Other%20Loot%20Sources">Other Loot Sources</a>, <a href="Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>, <a href="Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>, <a href="Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>, <a href="Other%3A%20Mod%20Packs">Mod Packs</a>, <a href="Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>, <a href="Farming%20and%20Looting%3A%20Quest%20Rewards">Quest Rewards</a>, <a href="General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>, <a href="Classes%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>, <a href="Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>, <a href="Audio%20and%20Visual%3A%20Text%20Changes">Text Changes</a>, <a href="Audio%20and%20Visual%3A%20UI%20Changes">UI Changes</a>, <a href="Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
@@ -39,16 +39,13 @@ OHL (web loading): Create a shortcut by dragging into a folder</em>
 <tr>
 <td align="center">
 <b>Required Pakfile:</b>
-<a href="https://drive.google.com/file/d/1_dXuYW9crAoZgPNfjbhIwW5pLByJLRVN/view?usp=share_link"><tt>Redux_99_P</tt></a>
+<a href="https://drive.google.com/file/d/1R6FTOFNsNd7SmFYTrTwbeReszrpG55sA/view?usp=share_link">https://drive.google.com/file/d/1R6FTOFNsNd7SmFYTrTwbeReszrpG55sA/view?usp=share_link</a>
 <br/>
 Pakfiles should be stored in an <tt>OakGame\Content\Paks\~mods</tt> directory <em>(create it if
 needed)</em>.
 </td>
 </tr>
 </table>
-
-[Download from Nexus](https://www.nexusmods.com/tinytinaswonderlands/mods/47) |
-----|
 
 ## Description (from inside mod)
 
@@ -78,8 +75,3 @@ needed)</em>.
     Redux v1.0.1 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Patch_1.0.1
     Redux v1.0.2 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes:_1.0.2
     Redux v1.0.3 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes:_1.0.3
-
-
-## Video Videos
-
-- https://www.youtube.com/watch?v=f3a6WSA4Uik

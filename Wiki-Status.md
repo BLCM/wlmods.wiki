@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the wlmods Github.  The last update time for
-this site was: **April 14, 2023 11:58 PM +0000 (UTC)**
+this site was: **April 23, 2023 11:58 AM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -21,4 +21,3 @@ and ask for help at [the community Discords](http://borderlandsmodding.com/commu
 - WARNING: Invalid category "gear-anointments" in `Redux/Wonderlands_Redux_AutoUpdate.wlhotfix`
 - WARNING: Invalid category "gear-com" in `Redux/Wonderlands_Redux_AutoUpdate.wlhotfix`
 - WARNING: Invalid category "mayhem" in `Redux/Wonderlands_Redux_AutoUpdate.wlhotfix`
-- WARNING: More than one license specified in `Redux/Wonderlands_Redux_AutoUpdate.wlhotfix`
