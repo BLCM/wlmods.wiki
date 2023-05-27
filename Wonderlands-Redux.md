@@ -79,6 +79,9 @@ Pakfiles should be stored in <tt>OakGame\Content\Paks</tt>.
     Redux v1.0.1 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Patch_1.0.1
     Redux v1.0.2 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes:_1.0.2
     Redux v1.0.3 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes:_1.0.3
+    Redux v1.0.4 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes:_1.0.4
+    Redux v1.0.5 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes_1.0.5
+    Redux v1.0.6 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes_1.0.6
 
 
 ## Video Videos
