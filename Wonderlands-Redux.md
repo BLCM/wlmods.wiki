@@ -41,7 +41,7 @@ OHL (web loading): Create a shortcut by dragging into a folder</em>
 <tr>
 <td align="center">
 <b>Required Pakfile:</b>
-<a href="https://drive.google.com/file/d/1_dXuYW9crAoZgPNfjbhIwW5pLByJLRVN/view?usp=share_link"><tt>Redux_99_P</tt></a>
+<a href="https://drive.google.com/file/d/16tneOVMxc2e4zOCXkD93g3UlqTohrHm2/view"><tt>Redux_99_P</tt></a>
 <br/>
 Pakfiles should be stored in <tt>OakGame\Content\Paks</tt>.
 </td>
@@ -75,13 +75,19 @@ Pakfiles should be stored in <tt>OakGame\Content\Paks</tt>.
     Done! Launch the game and enjoy!
     Once you see the new Redux Loading Screen and in the main menu in the bottom right you see several 1000's of hotfixes, you're good to go.
     
+    PATCHES
     Launch Patchnotes: https://wonderlandsredux.fandom.com/wiki/Main_Changes
     Redux v1.0.1 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Patch_1.0.1
-    Redux v1.0.2 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes:_1.0.2
-    Redux v1.0.3 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes:_1.0.3
-    Redux v1.0.4 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes:_1.0.4
-    Redux v1.0.5 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes_1.0.5
-    Redux v1.0.6 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes_1.0.6
+    Redux v1.0.2 Patchnotes:  https://wonderlandsredux.fandom.com/wiki/Redux_Patch_Notes:_1.0.2
+    
+    HOTFIXES
+    Redux v1.0.1 Hotfixnotes:  https://wonderlandsredux.fandom.com/wiki/Patch_1.0.1
+    Redux v1.0.2 Hotfixnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes:_1.0.2
+    Redux v1.0.3 Hotfixnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes:_1.0.3
+    Redux v1.0.4 Hotfixnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes:_1.0.4
+    Redux v1.0.5 Hotfixnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes_1.0.5
+    Redux v1.0.6 Hotfixnotes:  https://wonderlandsredux.fandom.com/wiki/Hotfix_Notes_1.0.6
+
 
 
 ## Video Videos
