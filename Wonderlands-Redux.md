@@ -39,7 +39,7 @@ OHL (web loading): Create a shortcut by dragging into a folder</em>
 <tr>
 <td align="center">
 <b>Required Pakfile:</b>
-<a href="https://drive.google.com/file/d/1ASFf3rvsxyFb0w3uZqLbs2PdIvtF9mmI/view?usp=sharing">https://drive.google.com/file/d/1ASFf3rvsxyFb0w3uZqLbs2PdIvtF9mmI/view?usp=sharing</a>
+<a href="https://drive.google.com/file/d/1h-Q_W_ZE5Dw327UxxvvuKIBf1TC317Mr/view">https://drive.google.com/file/d/1h-Q_W_ZE5Dw327UxxvvuKIBf1TC317Mr/view</a>
 <br/>
 Pakfiles should be stored in an <tt>OakGame\Content\Paks\~mods</tt> directory <em>(create it if
 needed)</em>.
